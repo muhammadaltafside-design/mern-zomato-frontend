@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: crimson;
+  color: white;
+}
+
+.auth-links .btn {
+  margin-left: 10px;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  color: crimson;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.wallpaper {
+  background: #f0f0f0;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.search-box input {
+  padding: 0.8rem;
+  width: 80%;
+  max-width: 400px;
+  font-size: 1rem;
+}
+
+.quick-searches {
+  padding: 2rem;
+  background-color: #fafafa;
+}
+
+.meal-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.meal-card {
+  flex: 1 1 150px;
+  padding: 1rem;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.search-box select {
+  padding: 0.6rem;
+  margin-right: 1rem;
+  width: 250px;
+  font-size: 1rem;
+}
+
+.input-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 400px;
+}
+
+.suggestions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-top: none;
+  background-color: white;
+  position: absolute;
+  top: 100%; /* aligns just below input */
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.suggestions-list li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestions-list li:hover {
+  background-color: #f0f0f0;
+}
+
+.btn.primary {
+  background-color: crimson;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filters {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  width: fit-content;
+  border-radius: 5px;
+}
+
+.results {
+  margin-top: 30px;
+}
+
+.result-card {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
